@@ -1,4 +1,4 @@
-# Clearday
+# Clearday 
 
 > GenAI assistant for families and communities facing severe winter smog and urban air pollution.
 
